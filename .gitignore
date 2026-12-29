@@ -1,0 +1,9 @@
+.DS_Store
+*.asv
+*.mat
+*.nii.gz
+node_sets_cholthal.m
+*restricted*
+node1_pontine_cholinergic.nii
+nodes_cholthal/
+subjects*/
