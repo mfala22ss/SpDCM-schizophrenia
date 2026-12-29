@@ -8,7 +8,7 @@ Do the connections between brainstem, thalamus and cortex differ in people with 
 >
 > Alenezi, M. (2026). *Spectral DCM in schizophrenia: two analyses of ds000030*. GitHub. https://github.com/mfala22ss/spdcm-schizophrenia
 >
-> The "Cite this repository" button on GitHub gives APA and BibTeX. What the licences require is set out under [Licence](#7-licence-and-citation).
+> Forms for LaTeX (BibTeX, biblatex), APA, MLA, Chicago, Harvard, IEEE, Vancouver and RIS are ready to copy at the end of [LICENSE](LICENSE). What the licences require is set out under [Licence](#7-licence-and-citation).
 
 ## Contents
 
