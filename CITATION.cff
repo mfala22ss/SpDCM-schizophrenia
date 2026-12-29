@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, credit Meshaal Alenezi and cite it as below."
+title: "Spectral DCM in schizophrenia: two analyses of ds000030"
+type: software
+authors:
+  - family-names: Alenezi
+    given-names: Meshaal
+    alias: mfala22ss
+repository-code: "https://github.com/mfala22ss/spdcm-schizophrenia"
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: "2026-12-29"

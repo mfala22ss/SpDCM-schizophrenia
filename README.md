@@ -35,5 +35,11 @@ Paths are written as `/path/to/...`: change them at the top of each script. Then
 
 ## Licence
 
-MIT for the code and text here, see `LICENSE`. SPM (GNU GPL), the atlases and `ds000030` (CC0)
+**Free to use, but credit Meshaal Alenezi.**
+
+- **Code: [MIT](LICENSE).** Every copy or substantial part must keep the copyright notice with my name.
+- **Documents and figures: [CC BY 4.0](LICENSE-CC-BY-4.0.txt).** You must credit me, link to the licence and say what you changed.
+- **In a paper, thesis, talk or product, please cite it as:** Meshaal Alenezi (2026). https://github.com/mfala22ss/spdcm-schizophrenia. GitHub's "Cite this repository" button gives other formats, from [CITATION.cff](CITATION.cff).
+
+SPM (GNU GPL), the atlases and `ds000030` (CC0)
 keep their own terms. Please cite the dataset: https://www.nature.com/articles/sdata2016110
